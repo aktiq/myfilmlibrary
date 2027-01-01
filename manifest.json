@@ -1,0 +1,17 @@
+{
+  "name": "My Film Library",
+  "short_name": "Film Library",
+  "start_url": "/myfilmlibrary/",
+  "scope": "/myfilmlibrary/",
+  "display": "standalone",
+  "background_color": "#2A0407",
+  "theme_color": "#3B060A",
+  "icons": [
+    {
+      "src": "./faviconv2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
